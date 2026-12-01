@@ -1,0 +1,421 @@
+/* 童行 TotSide 品牌官網 — 柔和、圓潤、立體，呼應 App 圖示的畫風 */
+
+:root {
+	--bg: #fff8ee;
+	--bg-tint: #f6efff;
+	--surface: #ffffff;
+	--text: #3a2e28;
+	--text-soft: #6e6058;
+	--purple: #7e54c8;
+	--purple-dark: #6440a8;
+	--purple-soft: #ece3fa;
+	--green: #3e8a4c;
+	--green-dark: #2f6f3b;
+	--green-soft: #dff0dc;
+	--radius-lg: 28px;
+	--radius-md: 20px;
+	--shadow: 0 2px 0 rgba(58, 46, 40, 0.04), 0 12px 32px rgba(90, 60, 40, 0.10);
+	--shadow-btn: 0 4px 0 rgba(0, 0, 0, 0.14);
+	color-scheme: light;
+}
+
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+}
+
+html {
+	scroll-behavior: smooth;
+	-webkit-text-size-adjust: 100%;
+}
+
+body {
+	margin: 0;
+	background: var(--bg);
+	color: var(--text);
+	font-family: "Noto Sans TC", system-ui, -apple-system, "PingFang TC", "Microsoft JhengHei", sans-serif;
+	font-size: 17px;
+	line-height: 1.75;
+	overflow-wrap: anywhere;
+}
+
+img,
+svg {
+	display: block;
+	max-width: 100%;
+}
+
+h1,
+h2,
+h3 {
+	margin: 0;
+	line-height: 1.3;
+}
+
+p {
+	margin: 0 0 0.8em;
+}
+
+.wrap {
+	width: 100%;
+	max-width: 960px;
+	margin: 0 auto;
+	padding: 0 20px;
+}
+
+/* 按鈕：圓角、底部厚邊，像可以按下去的立體按鍵 */
+.btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-height: 48px;
+	padding: 10px 24px;
+	border-radius: 999px;
+	font-weight: 700;
+	font-size: 16px;
+	text-decoration: none;
+	box-shadow: var(--shadow-btn);
+	transition: transform 0.12s ease, box-shadow 0.12s ease, background-color 0.12s ease;
+}
+
+.btn:active {
+	transform: translateY(3px);
+	box-shadow: 0 1px 0 rgba(0, 0, 0, 0.14);
+}
+
+.btn:focus-visible {
+	outline: 3px solid var(--purple);
+	outline-offset: 3px;
+}
+
+.btn-primary {
+	background: var(--purple);
+	color: #fff;
+}
+
+.btn-primary:hover {
+	background: var(--purple-dark);
+}
+
+.btn-green {
+	background: var(--green);
+	color: #fff;
+}
+
+.btn-green:hover {
+	background: var(--green-dark);
+}
+
+.btn-ghost {
+	background: var(--surface);
+	color: var(--green-dark);
+	box-shadow: inset 0 0 0 2px var(--green-soft), var(--shadow-btn);
+}
+
+.btn-dark {
+	background: var(--text);
+	color: #fff;
+}
+
+.btn-dark:hover {
+	background: #000;
+}
+
+/* 頁首 */
+.hero {
+	padding: 56px 0 48px;
+	text-align: center;
+	background:
+		radial-gradient(circle at 15% 10%, var(--purple-soft) 0, transparent 45%),
+		radial-gradient(circle at 90% 30%, var(--green-soft) 0, transparent 40%),
+		var(--bg);
+}
+
+.hero-icons {
+	display: flex;
+	justify-content: center;
+	gap: 20px;
+	margin-bottom: 28px;
+}
+
+.hero-icons img {
+	width: 96px;
+	height: 96px;
+	border-radius: 24px;
+	box-shadow: var(--shadow);
+}
+
+.hero-icons img:first-child {
+	transform: rotate(-6deg);
+}
+
+.hero-icons img:last-child {
+	transform: rotate(6deg) translateY(8px);
+}
+
+.brand {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 2px;
+}
+
+.brand-zh {
+	font-size: 52px;
+	font-weight: 700;
+	letter-spacing: 0.08em;
+}
+
+.brand-en {
+	font-size: 22px;
+	font-weight: 700;
+	color: var(--purple);
+	letter-spacing: 0.04em;
+}
+
+.tagline {
+	margin: 16px 0 12px;
+	font-size: 22px;
+	font-weight: 500;
+}
+
+.lead {
+	max-width: 34em;
+	margin: 0 auto 28px;
+	color: var(--text-soft);
+}
+
+/* 區塊 */
+.section {
+	padding: 56px 0;
+}
+
+.section-tint {
+	background: var(--bg-tint);
+}
+
+.section-title {
+	margin-bottom: 28px;
+	font-size: 28px;
+	text-align: center;
+}
+
+/* 承諾 */
+.values {
+	display: grid;
+	grid-template-columns: 1fr;
+	gap: 16px;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+/* 手機：圖示在左、文字在右，縮短整體長度；平板以上改回上下排列 */
+.value {
+	display: grid;
+	grid-template-columns: 44px 1fr;
+	column-gap: 14px;
+	align-items: start;
+	padding: 18px 20px 8px;
+	background: var(--surface);
+	border-radius: var(--radius-md);
+	box-shadow: var(--shadow);
+}
+
+.value-mark {
+	grid-row: span 2;
+	width: 44px;
+	height: 44px;
+	margin-bottom: 10px;
+	padding: 9px;
+	border-radius: 14px;
+	background: var(--purple-soft);
+	fill: none;
+	stroke: var(--purple);
+	stroke-width: 2;
+	stroke-linecap: round;
+	stroke-linejoin: round;
+}
+
+.value:nth-child(even) .value-mark {
+	background: var(--green-soft);
+	stroke: var(--green);
+}
+
+.value h3 {
+	margin-bottom: 6px;
+	font-size: 19px;
+}
+
+.value p {
+	color: var(--text-soft);
+	font-size: 16px;
+}
+
+p.value-note {
+	margin-top: 1.5rem;
+	font-size: 13px;
+	line-height: 1.6;
+}
+
+/* App 卡片 */
+.apps {
+	display: grid;
+	grid-template-columns: 1fr;
+	gap: 24px;
+}
+
+.app {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	padding: 28px 22px;
+	background: var(--surface);
+	border-radius: var(--radius-lg);
+	box-shadow: var(--shadow);
+	text-align: center;
+}
+
+.app-icon {
+	width: 112px;
+	height: 112px;
+	margin-bottom: 18px;
+	border-radius: 26px;
+	box-shadow: 0 8px 20px rgba(90, 60, 40, 0.16);
+}
+
+.app-name {
+	font-size: 24px;
+}
+
+.app-platform {
+	display: flex;
+	justify-content: center;
+	gap: 8px;
+	margin: 8px 0 14px;
+}
+
+.tag {
+	padding: 2px 12px;
+	border-radius: 999px;
+	font-size: 14px;
+	font-weight: 500;
+	background: var(--purple-soft);
+	color: var(--purple-dark);
+}
+
+.app-puzzle .tag {
+	background: var(--green-soft);
+	color: var(--green-dark);
+}
+
+.app-body {
+	display: flex;
+	flex: 1;
+	flex-direction: column;
+	text-align: left;
+}
+
+.app-name,
+.app-platform {
+	text-align: center;
+}
+
+.app-note {
+	color: var(--text-soft);
+	font-size: 15px;
+}
+
+.app-actions {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 12px;
+	margin-top: auto;
+	padding-top: 18px;
+}
+
+/* 合作與聯絡 */
+.contact {
+	max-width: 680px;
+	text-align: center;
+}
+
+.contact p {
+	margin-bottom: 24px;
+	color: var(--text-soft);
+	text-align: left;
+}
+
+/* 頁尾 */
+.footer {
+	padding: 32px 0 40px;
+	background: #f2e9dc;
+	color: var(--text-soft);
+	font-size: 14px;
+	text-align: center;
+}
+
+.disclaimer {
+	max-width: 36em;
+	margin: 0 auto 8px;
+}
+
+.copyright {
+	margin: 0;
+}
+
+/* 平板以上 */
+@media (min-width: 640px) {
+	.hero {
+		padding: 80px 0 72px;
+	}
+
+	.hero-icons img {
+		width: 120px;
+		height: 120px;
+		border-radius: 28px;
+	}
+
+	.brand-zh {
+		font-size: 64px;
+	}
+
+	.values {
+		grid-template-columns: repeat(2, 1fr);
+	}
+
+	.value {
+		display: block;
+		padding: 22px 22px 14px;
+	}
+
+	.contact p {
+		text-align: center;
+	}
+}
+
+@media (min-width: 880px) {
+	.values {
+		grid-template-columns: repeat(4, 1fr);
+	}
+
+	.apps {
+		grid-template-columns: repeat(2, 1fr);
+	}
+
+	.section {
+		padding: 72px 0;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	html {
+		scroll-behavior: auto;
+	}
+
+	.btn {
+		transition: none;
+	}
+}
