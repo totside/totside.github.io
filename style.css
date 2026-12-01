@@ -201,6 +201,27 @@ p {
 	text-align: center;
 }
 
+/* 品牌故事：一張置中的卡片，左側紫色邊線像一封信 */
+.story {
+	max-width: 680px;
+	margin: 0 auto;
+	padding: 24px 22px 12px;
+	background: var(--surface);
+	border-left: 6px solid var(--purple);
+	border-radius: var(--radius-md);
+	box-shadow: var(--shadow);
+}
+
+.story p {
+	margin-bottom: 1em;
+}
+
+.story p.story-sign {
+	color: var(--text-soft);
+	font-weight: 500;
+	text-align: right;
+}
+
 /* 承諾 */
 .values {
 	display: grid;
