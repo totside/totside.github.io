@@ -44,7 +44,10 @@
 			<img class="guide-hero-icon" src="../../assets/kid-choice-256.webp" alt="" width="88" height="88">
 			<h1>童行選一選<span>使用說明</span></h1>
 			<p class="lead">大人準備選項，小朋友在大大的按鈕上點選，App 會唸出來。<br>用完之後，大人<strong>用一根手指向左滑過半個螢幕</strong>就能回來。</p>
-			<a class="btn btn-primary" href="#exit">直接看怎麼回到準備畫面</a>
+			<div class="cta-actions">
+				<a class="btn btn-primary" href="#exit">直接看怎麼回到準備畫面</a>
+				<a class="btn btn-ghost" href="#web">用 iPhone／iPad？看網頁版說明</a>
+			</div>
 		</div>
 	</header>
 
@@ -77,6 +80,7 @@
 		<section class="section section-tint" aria-labelledby="setup-title">
 			<div class="wrap">
 				<h2 id="setup-title" class="section-title">準備選項（大人用）</h2>
+				<p class="note note-center shot-note">以下截圖是 Android 版。網頁版的畫面大致相同，差異見下方的<a href="#web">「Android 版和網頁版」</a>。</p>
 				<div class="explain">
 					<figure class="device device-portrait">
 						<div class="device-screen">
@@ -215,17 +219,49 @@
 			</div>
 		</section>
 
+		<!-- Android 版和網頁版 -->
+		<section id="web" class="section section-tint" aria-labelledby="web-title">
+			<div class="wrap">
+				<h2 id="web-title" class="section-title">Android 版和網頁版</h2>
+				<p class="exit-lead">兩個版本的功能大致相同：準備 2～4 個選項、常用選項、歷史紀錄、直書大字加注音、點選後用台灣腔語音朗讀，以及向左滑過半個螢幕回到準備畫面。</p>
+				<ul class="platforms">
+					<li class="platform">
+						<h3>Android 版</h3>
+						<p>Android 手機、平板<strong>建議用這個</strong>，朗讀和操作都比較順。</p>
+						<a class="btn btn-primary" href="https://github.com/totside/kid-choice/releases/latest/download/kid-choice.apk" data-ga-app="kid-choice" data-ga-link="apk">下載 Android 版</a>
+					</li>
+					<li class="platform">
+						<h3>網頁版</h3>
+						<p>給 <strong>iPhone、iPad</strong> 使用。iPhone 和 iPad 上沒有童行選一選的 App 可以安裝，用瀏覽器打開就能用。</p>
+						<a class="btn btn-primary" href="https://totside.github.io/kid-choice/" data-ga-app="kid-choice" data-ga-link="web">打開網頁版</a>
+					</li>
+				</ul>
+
+				<h3 class="sub-title">使用網頁版時要注意</h3>
+				<ul class="exit-tips web-tips">
+					<li><strong>先加入主畫面</strong>：在 Safari 按「分享」→「加入主畫面」，以後從主畫面的圖示打開。這樣才能全螢幕使用，常用選項等資料也比較不會被清掉（沒加入主畫面時，Safari 可能在一段時間沒使用後，自動清除網站的資料）。</li>
+					<li><strong>第一次打開要下載約 80 MB</strong>（主要是語音），建議在 Wi-Fi 下打開。下載完成前，「開始選擇」按鈕會顯示下載進度；下載完之後，沒有網路也能使用。離線時，以前沒出現過的字可能會用一般字型顯示，不是楷體。</li>
+					<li><strong>進入選擇畫面時，請把手機轉成橫向</strong>。網頁沒辦法自動鎖定方向，畫面會提示您轉向。</li>
+					<li><strong>台灣腔語音需要 iOS 18 以上</strong>。比較舊的 iOS 會改用裝置內建的語音朗讀，讀音可能和字旁的注音不一樣，畫面上會提示。</li>
+					<li>iPhone 的靜音開關打開時，<strong>一樣會出聲</strong>。朗讀時，其他 App 正在播放的音樂可能會暫停。</li>
+					<li><strong>語音輸入</strong>：網頁版每一格旁邊沒有麥克風按鈕，請點進輸入框，再用鍵盤上的麥克風（聽寫）說出選項。「一口氣唸全部」只在 iPhone、iPad 上提供：按下後，用鍵盤的麥克風一次說完所有選項，選項之間停一下，就會自動分開。</li>
+					<li><strong>常用選項和歷史紀錄存在這台裝置的瀏覽器裡</strong>：網頁版和 Android 版的資料不互通；清除 Safari 的網站資料時，也會一起清掉。</li>
+					<li><strong>網頁版會自動更新</strong>。畫面最上方出現「有新版本了，點這裡更新」時，點一下就好。</li>
+				</ul>
+			</div>
+		</section>
+
 		<!-- 常見問題 -->
-		<section class="section section-tint" aria-labelledby="faq-title">
+		<section class="section" aria-labelledby="faq-title">
 			<div class="wrap faq">
 				<h2 id="faq-title" class="section-title">常見問題</h2>
 				<details>
 					<summary>「開始選擇」按鈕是灰色的，按不下去？</summary>
-					<p>剛打開 App 時，語音需要幾秒鐘準備，按鈕會顯示「語音引擎啟動中…」。等它變回「開始選擇」就可以按了。另外，至少要填寫兩個選項才能開始。</p>
+					<p>剛打開 App 時，語音需要幾秒鐘準備，按鈕會顯示「語音引擎啟動中…」。等它變回「開始選擇」就可以按了。網頁版第一次打開時，按鈕會顯示語音的下載進度，要等下載完成。另外，至少要填寫兩個選項才能開始。</p>
 				</details>
 				<details>
 					<summary>需要網路嗎？</summary>
-					<p>朗讀選項的語音直接在手機上合成，不需要網路。只有「語音輸入」使用的是手機系統的語音辨識服務，視手機而定，可能需要連上網路。</p>
+					<p>朗讀選項的語音直接在裝置上合成，不需要網路。網頁版只有第一次打開時要連網下載語音。「語音輸入」使用的是手機系統的語音辨識服務，視手機而定，可能需要連上網路。</p>
 				</details>
 				<details>
 					<summary>回到準備畫面後，選項不見了？</summary>
@@ -233,17 +269,20 @@
 				</details>
 				<details>
 					<summary>我的手機可以用嗎？</summary>
-					<p>需要 Android 7.0 以上、64 位元 ARM 處理器的手機或平板，近年的機種幾乎都可以。</p>
+					<p>Android 版需要 Android 7.0 以上、64 位元 ARM 處理器的手機或平板，近年的機種幾乎都可以。iPhone、iPad 請用網頁版；台灣腔語音需要 iOS 18 以上。</p>
 				</details>
 			</div>
 		</section>
 
-		<section class="section" aria-labelledby="dl-title">
+		<section class="section section-tint" aria-labelledby="dl-title">
 			<div class="wrap guide-cta">
-				<h2 id="dl-title" class="section-title">下載童行選一選</h2>
+				<h2 id="dl-title" class="section-title">開始使用童行選一選</h2>
 				<p>對家長永久免費，沒有廣告，也沒有內購。</p>
-				<!-- 固定檔名，GitHub 會自動指向最新版 -->
-				<a class="btn btn-primary" href="https://github.com/totside/kid-choice/releases/latest/download/kid-choice.apk" data-ga-app="kid-choice" data-ga-link="apk">下載 Android 版</a>
+				<div class="cta-actions">
+					<!-- 固定檔名，GitHub 會自動指向最新版 -->
+					<a class="btn btn-primary" href="https://github.com/totside/kid-choice/releases/latest/download/kid-choice.apk" data-ga-app="kid-choice" data-ga-link="apk">下載 Android 版</a>
+					<a class="btn btn-primary" href="https://totside.github.io/kid-choice/" data-ga-app="kid-choice" data-ga-link="web">iPhone／iPad 用網頁版</a>
+				</div>
 				<p class="apk-tip" hidden>下載卡在 100% 不會完成時，請長按「下載 Android 版」，選「下載連結」。</p>
 			</div>
 		</section>
