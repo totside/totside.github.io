@@ -362,6 +362,19 @@ p.value-note {
 	padding-top: 18px;
 }
 
+/* Android 下載 APK 卡在 100% 的說明（只在 Android 顯示，見各頁底部的 script）。
+   Chrome 約 150 版起，點連結下載 APK 常停在 100% 不會完成；長按改選「下載連結」就正常。 */
+.apk-tip {
+	margin-top: 12px;
+	color: var(--text-soft);
+	font-size: 14px;
+	text-align: center;
+}
+
+.apk-tip[hidden] {
+	display: none;
+}
+
 /* 合作與聯絡 */
 .contact {
 	max-width: 680px;

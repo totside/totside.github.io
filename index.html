@@ -109,6 +109,7 @@
 								<a class="btn btn-primary" href="https://github.com/totside/kid-choice/releases/latest/download/kid-choice.apk" data-ga-app="kid-choice" data-ga-link="apk">下載 Android 版</a>
 								<a class="btn btn-ghost" href="guide/kid-choice/" data-ga-app="kid-choice" data-ga-link="guide">使用說明</a>
 							</div>
+							<p class="apk-tip" hidden>下載卡在 100% 不會完成時，請長按「下載 Android 版」，選「下載連結」。</p>
 						</div>
 					</article>
 
@@ -126,6 +127,7 @@
 								<a class="btn btn-ghost" href="https://github.com/totside/kid-puzzle/releases/latest/download/kid-puzzle.apk" data-ga-app="kid-puzzle" data-ga-link="apk">下載 Android 版</a>
 								<a class="btn btn-ghost" href="guide/kid-puzzle/" data-ga-app="kid-puzzle" data-ga-link="guide">使用說明</a>
 							</div>
+							<p class="apk-tip" hidden>下載卡在 100% 不會完成時，請長按「下載 Android 版」，選「下載連結」。</p>
 						</div>
 					</article>
 				</div>
@@ -150,6 +152,10 @@
 
 	<script>
 		document.getElementById("year").textContent = String(new Date().getFullYear());
+		// 下載 APK 卡在 100% 的說明只給 Android 看（style.css 的 .apk-tip）
+		if (/Android/i.test(navigator.userAgent)) {
+			document.querySelectorAll(".apk-tip").forEach(function (el) { el.hidden = false; });
+		}
 	</script>
 </body>
 </html>
